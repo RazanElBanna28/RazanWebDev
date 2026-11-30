@@ -1,0 +1,13 @@
+{
+  "name": "cse343-lab8-mini-twitter",
+  "version": "1.0.0",
+  "description": "Mini-Twitter REST API and Frontend for CSE343 Lab 8",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
