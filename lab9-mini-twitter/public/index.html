@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini-Twitter | CSE343 Lab 8</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <h1>Mini-Twitter</h1>
+      </div>
+      <div class="topbar-right">
+        <span id="server-status" class="status-badge">Connecting...</span>
+        <button id="refresh-btn" class="btn btn-ghost">Refresh</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="composer-card">
+      <h2>Create a Post</h2>
+      <form id="create-post-form">
+        <input type="text" id="post-title" class="input" placeholder="Post title..." required />
+        <textarea id="post-content" class="textarea" rows="3" placeholder="What's happening?" required></textarea>
+        <div class="composer-footer">
+          <span class="endpoint-hint">POST /posts</span>
+          <button type="submit" class="btn btn-primary">Publish Post</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="posts-container" class="feed"></section>
+  </main>
+
+  <script src="api.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
